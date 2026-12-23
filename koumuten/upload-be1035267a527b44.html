@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>森の木工務店｜見本サイト</title>
+<meta name="claude:search" content="架空のお店を題材にした、小さな店舗向けホームページの見本です。スマホ対応の1ページ構成で、特長・料金・よくある質問・アクセス・問い合わせフォームを載せています。Web制作のポートフォリオ用サンプルです。">
+<meta name="description" content="架空の地域工務店の見本サイトです。新築・リフォーム・小さな修繕まで。">
+<meta name="robots" content="noindex">
+<style>
+:root{--navy:#1f3347;--navy-l:#2c4862;--wood:#c08a53;--wood-l:#f4ebe0;--ink:#1e2a35;--muted:#5f6b76;--line:#dfe4e8;--bg:#f7f8f9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;color:var(--ink);line-height:1.8;font-size:16px;background:#fff}
+a{color:inherit}
+.notice{background:var(--wood);color:#fff;text-align:center;font-size:13px;padding:6px 12px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;color:var(--navy)}
+.logo small{display:block;font-size:11px;font-weight:400;color:var(--muted);letter-spacing:.05em}
+.nav ul{display:flex;gap:22px;list-style:none;font-size:14px;font-weight:600}
+.nav ul a{text-decoration:none}
+.tel{text-align:right;line-height:1.3}
+.tel b{font-size:20px;color:var(--navy);display:block}
+.tel span{font-size:11px;color:var(--muted)}
+.hero{background:linear-gradient(100deg,rgba(31,51,71,.96) 0%,rgba(31,51,71,.85) 55%,rgba(31,51,71,.35) 100%),linear-gradient(135deg,#8a6a4a,#c9a27a);color:#fff;padding:96px 20px 88px}
+.hero-in{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+.hero small{color:#e8c9a6;font-weight:700;letter-spacing:.15em;font-size:13px}
+.hero h1{font-size:42px;line-height:1.45;margin:12px 0 18px}
+.hero p{opacity:.9;margin-bottom:28px;max-width:34em}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:6px;font-weight:700;text-decoration:none}
+.btn-w{background:var(--wood);color:#fff}
+.btn-o{border:1px solid rgba(255,255,255,.7);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:18px 10px;text-align:center}
+.stat b{display:block;font-size:28px;color:#f1d3b0}
+.stat span{font-size:12px;opacity:.85}
+section{padding:84px 20px}
+.in{max-width:1120px;margin:0 auto}
+.head{margin-bottom:40px}
+.head small{color:var(--wood);font-weight:700;letter-spacing:.2em;font-size:12px}
+.head h2{font-size:30px;color:var(--navy)}
+.head p{color:var(--muted);margin-top:6px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc-card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.svc-img{height:150px;display:grid;place-items:center}
+.s1{background:linear-gradient(135deg,#d8c1a5,#a77d55)}
+.s2{background:linear-gradient(135deg,#9fb3c4,#4d6a85)}
+.s3{background:linear-gradient(135deg,#c7d3c0,#7f9a74)}
+.svc-body{padding:22px}
+.svc-body h3{font-size:18px;color:var(--navy);margin-bottom:6px}
+.svc-body p{font-size:14px;color:var(--muted)}
+.svc-body .from{margin-top:10px;font-weight:700;color:var(--wood)}
+.gray{background:var(--bg)}
+.works{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.work{display:grid;grid-template-columns:150px 1fr;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.work .ph{background:linear-gradient(135deg,#b99673,#7a5a3c)}
+.work:nth-child(2) .ph{background:linear-gradient(135deg,#8fa7bb,#3f5c76)}
+.work:nth-child(3) .ph{background:linear-gradient(135deg,#a9bba0,#5e7a55)}
+.work:nth-child(4) .ph{background:linear-gradient(135deg,#d4b996,#9b7550)}
+.work div.t{padding:18px 20px}
+.tag{display:inline-block;font-size:11px;background:var(--wood-l);color:var(--wood);font-weight:700;padding:2px 10px;border-radius:999px;margin-bottom:6px}
+.work h3{font-size:16px;color:var(--navy)}
+.work p{font-size:13px;color:var(--muted)}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.why div{border-top:3px solid var(--wood);padding-top:16px}
+.why b{display:block;color:var(--navy);margin-bottom:6px}
+.why p{font-size:14px;color:var(--muted)}
+.steps{display:flex;gap:8px;flex-wrap:wrap;counter-reset:s}
+.steps li{list-style:none;flex:1 1 150px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;font-size:14px;font-weight:700;color:var(--navy)}
+.steps li::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;margin-right:8px;font-size:13px}
+.company{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:12px 6px;text-align:left;vertical-align:top}
+th{width:32%;color:var(--navy)}
+.map{border-radius:12px;background:repeating-linear-gradient(45deg,#e8ecef,#e8ecef 12px,#f2f4f6 12px,#f2f4f6 24px);min-height:260px;display:grid;place-items:center;color:var(--muted);font-size:14px}
+.contact{background:var(--navy);color:#fff}
+.contact .head h2{color:#fff}
+.contact-in{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+.contact-in .box{background:var(--navy-l);border-radius:12px;padding:24px;margin-bottom:16px}
+.contact-in .box b{font-size:24px;display:block}
+form{background:#fff;color:var(--ink);border-radius:12px;padding:28px}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:6px;font:inherit}
+textarea{min-height:100px}
+form button{margin-top:18px;width:100%;border:none;cursor:pointer;font-size:16px}
+footer{background:#14222f;color:#aab6c1;text-align:center;font-size:13px;padding:26px 20px}
+@media (max-width:900px){
+ .nav ul,.tel{display:none}
+ .hero{padding:56px 20px}
+ .hero-in,.company,.contact-in{grid-template-columns:1fr}
+ .hero h1{font-size:28px}
+ .svc,.works,.why{grid-template-columns:1fr}
+ .work{grid-template-columns:110px 1fr}
+ section{padding:56px 20px}
+}
+</style>
+</head>
+<body>
+<div class="notice">このサイトは架空の工務店の見本です（制作：ハヤテWeb）</div>
+<header>
+ <div class="nav">
+  <a class="logo" href="#top">
+   <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#1f3347"/><path d="M6 18 17 8l11 10" stroke="#c08a53" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="11" y="18" width="12" height="9" fill="#c08a53"/></svg>
+   <span>森の木工務店<small>地域密着 創業40年</small></span>
+  </a>
+  <ul>
+   <li><a href="#service">事業内容</a></li>
+   <li><a href="#works">施工事例</a></li>
+   <li><a href="#why">選ばれる理由</a></li>
+   <li><a href="#company">会社案内</a></li>
+  </ul>
+  <div class="tel"><b>000-000-0000</b><span>受付 8:00〜18:00（日曜定休）</span></div>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="hero-in">
+  <div>
+   <small>新築・リフォーム・修繕</small>
+   <h1>建てたあとも、<br>ずっと近くにいる工務店。</h1>
+   <p>〇〇市を中心に、家づくりから水まわりの修理まで。地元の大工が自分の手で建て、何かあればすぐに駆けつけます。</p>
+   <div class="btns"><a class="btn btn-w" href="#contact">無料で相談する</a><a class="btn btn-o" href="#works">施工事例を見る</a></div>
+  </div>
+  <div class="stats">
+   <div class="stat"><b>40</b><span>年の実績</span></div>
+   <div class="stat"><b>30</b><span>分以内に駆けつけ</span></div>
+   <div class="stat"><b>10</b><span>年の無料点検</span></div>
+  </div>
+ </div>
+</div>
+
+<section id="service">
+ <div class="in">
+  <div class="head"><small>SERVICE</small><h2>事業内容</h2><p>大きな工事から小さな困りごとまで、まずはご相談ください。</p></div>
+  <div class="svc">
+   <div class="svc-card"><div class="svc-img s1"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><div class="svc-body"><h3>注文住宅</h3><p>暮らし方を伺って一から設計する、木の家づくり。</p><div class="from">坪単価 60万円〜</div></div></div>
+   <div class="svc-card"><div class="svc-img s2"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M4 20h16"/><path d="M6 20V9h12v11"/><path d="M9 13h6"/></svg></div><div class="svc-body"><h3>リフォーム</h3><p>キッチン・浴室・間取り変更・断熱改修まで。</p><div class="from">50万円〜</div></div></div>
+   <div class="svc-card"><div class="svc-img s3"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M14 6l4 4-8 8H6v-4z"/><path d="M12 8l4 4"/></svg></div><div class="svc-body"><h3>小さな修繕</h3><p>網戸の張り替え、戸のがたつき、雨どいの修理など。</p><div class="from">出張費無料・5,000円〜</div></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="works" class="gray">
+ <div class="in">
+  <div class="head"><small>WORKS</small><h2>施工事例</h2><p>※見本のため、事例はすべて架空です。実際の制作では写真と実例を掲載します。</p></div>
+  <div class="works">
+   <div class="work"><div class="ph"></div><div class="t"><span class="tag">新築</span><h3>無垢材の平屋（〇〇町）</h3><p>延床28坪・工期5か月。家族4人が集まる広い土間リビング。</p></div></div>
+   <div class="work"><div class="ph"></div><div class="t"><span class="tag">リフォーム</span><h3>築35年の水まわり一新</h3><p>キッチン・浴室・トイレを4週間で。費用 280万円。</p></div></div>
+   <div class="work"><div class="ph"></div><div class="t"><span class="tag">断熱改修</span><h3>冬も暖かい和室に</h3><p>床下と内窓の断熱で、朝の室温が約5℃上がりました。</p></div></div>
+   <div class="work"><div class="ph"></div><div class="t"><span class="tag">修繕</span><h3>台風後の雨どい交換</h3><p>ご連絡の翌日に訪問し、半日で交換しました。</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="why">
+ <div class="in">
+  <div class="head"><small>REASON</small><h2>選ばれる4つの理由</h2></div>
+  <div class="why">
+   <div><b>自社の大工が施工</b><p>下請けに丸投げせず、顔の見える職人が最後まで担当します。</p></div>
+   <div><b>見積もりは明朗に</b><p>項目ごとに金額を示し、追加費用は必ず事前にご相談します。</p></div>
+   <div><b>近いからすぐ来る</b><p>拠点から30分圏内が対応エリア。急なトラブルにも対応します。</p></div>
+   <div><b>10年の無料点検</b><p>引き渡し後も定期的に伺い、小さな不具合を早めに直します。</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="gray">
+ <div class="in">
+  <div class="head"><small>FLOW</small><h2>ご相談から完成まで</h2></div>
+  <ol class="steps">
+   <li>お問い合わせ</li><li>現地調査</li><li>お見積もり</li><li>ご契約</li><li>工事</li><li>お引き渡し・点検</li>
+  </ol>
+ </div>
+</section>
+
+<section id="company">
+ <div class="in">
+  <div class="head"><small>COMPANY</small><h2>会社案内</h2></div>
+  <div class="company">
+   <table>
+    <tr><th>会社名</th><td>森の木工務店（架空）</td></tr>
+    <tr><th>所在地</th><td>〇〇県〇〇市森町7-8-9</td></tr>
+    <tr><th>創業</th><td>1986年</td></tr>
+    <tr><th>対応エリア</th><td>〇〇市・△△町・□□村</td></tr>
+    <tr><th>許可・資格</th><td>建設業許可・一級建築士 在籍（実際の制作では番号を掲載）</td></tr>
+    <tr><th>営業時間</th><td>8:00〜18:00（日曜・祝日定休）</td></tr>
+   </table>
+   <div class="map">ここに地図が入ります</div>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="in contact-in">
+  <div>
+   <div class="head"><small>CONTACT</small><h2>無料相談・お見積もり</h2></div>
+   <div class="box"><span style="font-size:13px;opacity:.8">お電話でのご相談</span><b>000-000-0000</b><span style="font-size:13px;opacity:.8">8:00〜18:00（日曜定休）</span></div>
+   <p style="font-size:14px;opacity:.85">「こんなこと頼んでいいのかな」という小さなことでも大丈夫です。</p>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.ok').hidden=false">
+   <label for="k">ご相談の種類</label>
+   <select id="k"><option>新築</option><option>リフォーム</option><option>修繕・修理</option><option>その他</option></select>
+   <label for="n">お名前</label><input id="n" type="text" placeholder="山田 太郎">
+   <label for="t">電話番号またはメール</label><input id="t" type="text" placeholder="090-0000-0000">
+   <label for="m">ご相談内容</label><textarea id="m" placeholder="例：浴室が古くなったので交換したい。予算は100万円ほど。"></textarea>
+   <button class="btn btn-w" type="submit">送信する</button>
+  <p class="ok" hidden style="margin-top:12px;font-weight:700;text-align:center">見本サイトのため、送信はされません。</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>© 森の木工務店（架空の会社）　見本制作：ハヤテWeb</footer>
+</body>
+</html>
